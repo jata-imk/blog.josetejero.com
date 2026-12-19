@@ -246,7 +246,7 @@ export default function AboutPage() {
           <div style={{ flex: 1 }}>
             <div style={{ fontSize: 16, fontWeight: 700 }}>Curriculum Vitae</div>
             <div style={{ fontSize: 13.5, color: 'var(--ink-3)', marginTop: 2 }}>
-              PDF · {ABOUT.cv.pages} páginas · actualizado {ABOUT.cv.updated}
+              PDF · {ABOUT.cv.pages} {ABOUT.cv.pages === 1 ? 'página' : 'páginas'} · actualizado {ABOUT.cv.updated}
             </div>
           </div>
           <a href={ABOUT.cv.url} download className="btn btn-secondary">

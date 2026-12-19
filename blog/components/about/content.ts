@@ -15,8 +15,8 @@ export const ABOUT = {
   },
   cv: {
     url:  '/documents/cv.pdf',
-    pages: 2,
-    updated: 'mar 2026',
+    pages: 1,
+    updated: 'dic 2026',
   },
 } as const
 
@@ -24,14 +24,14 @@ export const EXPERIENCE = [
   {
     org: 'Ayuntamiento de Mérida',
     role: 'Desarrollador Web',
-    period: 'Abr 2024 — Actualidad',
+    period: 'Abr 2025 — Actualidad',
     desc: 'Migración y optimización de sistemas cartográficos con MapLibre, geoprocesos y APIs con FastAPI.',
     active: true,
   },
   {
     org: 'Financial Assesment Group',
     role: 'Desarrollador Full-Stack',
-    period: 'Jul 2023 — Mar 2024',
+    period: 'Jul 2023 — Mar 2025',
     desc: 'Migración de software financiero a Laravel, Vue.js y Docker; despliegues en múltiples servidores.',
     active: false,
   },
